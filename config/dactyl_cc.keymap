@@ -148,7 +148,7 @@
               game_layer {
                      display-name = "Gaming";
                      bindings = <
-&trans        &trans        &trans        &trans        &trans        &trans        &kp N5        &kp N4        &kp N3        &kp N2        &kp N1        &tog KGAM
+&trans        &trans        &trans        &trans        &trans        &trans        &kp N1        &kp N2        &kp N3        &kp N4        &kp N5        &tog KGAM
 &kp TAB       &kp T         &kp Q         &kp W         &kp E         &kp R         &kp R         &kp E         &kp W         &kp Q         &kp T         &kp TAB
 &kp G         &kp LSHFT     &kp A         &kp S         &kp D         &kp F         &kp F         &kp A         &kp S         &kp D         &kp LSHFT     &kp G
 &kp M         &trans        &trans        &trans        &trans        &trans        &kp B         &kp V         &kp C         &kp X         &kp Z         &kp M
